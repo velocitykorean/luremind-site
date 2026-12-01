@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>LureMind — Read the water. Pick the lure.</title>
+<meta name="description" content="LureMind turns a photo of your fishing spot plus live weather into three ranked lure picks — with the exact color, depth and retrieve." />
+<style>
+  :root { --bg:#04090D; --surface:#0A181F; --line:rgba(214,245,240,.10); --text:#EFF9F7; --muted:#8EA9B2; --dim:#5D7782; --signal:#2FE3C4; --lure:#C6F36B; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; overflow-x:hidden; }
+  .glow { position:fixed; inset:-30% -20% auto; height:720px; background:radial-gradient(circle at 70% 20%, rgba(47,227,196,.14), transparent 60%); pointer-events:none; }
+  main { position:relative; max-width:980px; margin:0 auto; padding:48px 24px 80px; }
+  .brand { display:flex; align-items:center; gap:10px; margin-bottom:70px; }
+  .orb { width:34px; height:34px; border-radius:50%; background:var(--signal); display:grid; place-items:center; color:#04110F; font-weight:800; font-size:17px; }
+  .brand span { font-weight:700; font-size:21px; letter-spacing:-.5px; }
+  .hero { display:flex; gap:48px; align-items:center; flex-wrap:wrap; }
+  .hero-text { flex:1 1 460px; }
+  h1 { font-size:60px; line-height:1.02; letter-spacing:-2.6px; margin:0 0 18px; }
+  h1 em { font-style:normal; color:var(--signal); }
+  .sub { font-size:18px; color:var(--muted); max-width:520px; margin:0 0 28px; }
+  .cta { display:inline-flex; align-items:center; gap:10px; background:var(--signal); color:#04110F; font-weight:700; padding:14px 22px; border-radius:999px; text-decoration:none; }
+  .cta span { opacity:.65; font-weight:600; font-size:13px; }
+  .icon { width:240px; height:240px; border-radius:54px; box-shadow:0 30px 80px rgba(0,0,0,.5); }
+  .features { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; margin-top:74px; }
+  .feature { background:var(--surface); border:1px solid var(--line); border-radius:22px; padding:22px; }
+  .feature .num { color:var(--signal); font-weight:700; font-size:12px; letter-spacing:1.4px; }
+  .feature h3 { margin:10px 0 6px; font-size:17px; letter-spacing:-.3px; }
+  .feature p { margin:0; color:var(--muted); font-size:14px; }
+  .strip { margin-top:64px; background:linear-gradient(135deg, rgba(47,227,196,.12), rgba(10,24,31,.9)); border:1px solid rgba(47,227,196,.18); border-radius:26px; padding:30px; }
+  .strip h2 { margin:0 0 10px; font-size:26px; letter-spacing:-.8px; }
+  .strip p { color:var(--muted); margin:0; max-width:720px; }
+  footer { border-top:1px solid var(--line); margin-top:64px; padding-top:22px; color:var(--dim); font-size:13px; display:flex; gap:18px; flex-wrap:wrap; }
+  a { color:var(--signal); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+</style>
+</head>
+<body>
+<div class="glow"></div>
+<main>
+  <div class="brand"><div class="orb">◈</div><span>LureMind</span></div>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Read the water.<br /><em>Pick the lure.</em></h1>
+      <p class="sub">One photo of your spot plus live weather, pressure and light. LureMind gives you three ranked lure picks with the exact color, depth and retrieve — and the reason why.</p>
+      <a class="cta" href="mailto:support@luremind.app?subject=LureMind%20early%20access">Get early access <span>iOS</span></a>
+    </div>
+    <img class="icon" src="icon.png" alt="LureMind app icon" />
+  </section>
+
+  <section class="features">
+    <div class="feature">
+      <div class="num">01</div>
+      <h3>The read, not a list</h3>
+      <p>Water temperature, clarity, pressure trend, light and season combine into one clear starting point.</p>
+    </div>
+    <div class="feature">
+      <div class="num">02</div>
+      <h3>Exact color and depth</h3>
+      <p>Not “throw a crankbait.” A specific pattern, color, size, working depth and retrieve.</p>
+    </div>
+    <div class="feature">
+      <div class="num">03</div>
+      <h3>Built for everywhere</h3>
+      <p>Bass, trout, pike, carp, snakehead, barramundi, snook and more. 59 species, 48 lure patterns.</p>
+    </div>
+    <div class="feature">
+      <div class="num">04</div>
+      <h3>Your logbook learns</h3>
+      <p>Every catch saves the conditions. Over time, LureMind shows the pattern that works on your water.</p>
+    </div>
+  </section>
+
+  <section class="strip">
+    <h2>Free to try. One read, then decide.</h2>
+    <p>Your first water read is free. Unlock unlimited scans, every species and the full reasoning with LureMind Pro — $29.99/year with a 3-day free trial, or $7.99/month.</p>
+  </section>
+
+  <footer>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="terms.html">Terms of Use</a>
+    <a href="mailto:support@luremind.app">support@luremind.app</a>
+    <span>© 2026 LureMind</span>
+  </footer>
+</main>
+</body>
+</html>
